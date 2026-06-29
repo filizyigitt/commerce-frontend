@@ -1,6 +1,6 @@
 import AboutHero from "../components/about/AboutHero";
 import AboutSupport from "../components/about/AboutSupport";
-import AboutCTA from "../components/about/AboutCTA";
+import AboutCTA from "../components/about/AboutCta";
 
 export default function About() {
 
